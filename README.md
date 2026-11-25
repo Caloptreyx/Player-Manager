@@ -27,6 +27,24 @@ Package name: `dev.caloptreyx.playermanager` · Requires panel `>=1.2.10`
   so the same page works for every supported game. Tabs, forms and actions follow what the detected game
   supports.
 
+## Screenshots
+
+**Online players**: live player list with status tiles, whitelist toggle, and quick actions.
+
+![Online players view](docs/screenshots/online-players.png)
+
+**Whitelist, operators & bans**: manage server lists with search, operator levels, and ban reasons.
+
+![Whitelist management tab](docs/screenshots/whitelist.png)
+
+**Player profile**: inspect health, hunger, experience, game mode, coordinates, spawn point, and active effects.
+
+![Player profile overview](docs/screenshots/player-profile.png)
+
+**Inventory viewer**: Minecraft-style view of armor, offhand, hotbar, and inventory slots with live item giving and slot clearing.
+
+![Player inventory view](docs/screenshots/player-inventory.png)
+
 ## How changes are applied
 
 | Server | State | How |
